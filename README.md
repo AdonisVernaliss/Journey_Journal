@@ -1,4 +1,4 @@
-## <a href="https://github.com/tmsnn/Journey_Journal"><img src="https://readme-typing-svg.demolab.com?font=Josefin+Sans&size=40&duration=3000&pause=500&color=360672&background=263F6800&center=true&vCenter=true&repeat=true&width=550&lines=Web+Project+-+Journey+Journal;" alt="..." /></a>
+## <a href="README.md"><img src="https://readme-typing-svg.demolab.com?font=Josefin+Sans&size=40&duration=3000&pause=500&color=360672&background=263F6800&center=true&vCenter=true&repeat=true&width=550&lines=Web+Project+-+Journey+Journal;" alt="..." /></a>
 
 
 ## Frontend:
@@ -8,63 +8,38 @@ TypeScript, HTML, CSS, Framework Angular
 Python, Framework Django 
 
 ## Getting Started
-To run this application locally, you'll need to have Python 3 and Node.js installed on your machine. You can download Python 3 from the official website (https://www.python.org/downloads/) and Node.js from the official website (https://nodejs.org/en/download/).
 
-## Backend Side: 
-To get the backend up and running, follow these steps:
+The Django backend is in [Backend/journey_journal_back](Backend/journey_journal_back/). The Angular frontend is in [Frontend/journey_journal_front](Frontend/journey_journal_front/).
 
-   Clone the repository and navigate to the backend directory 
-   ```Shell
-   $ git clone https://github.com/tmsnn/Journey_Journal.git
-   ```
-   Create a new Python virtual environment using the command
-   ```Shell
-   $ python -m venv venv
-   ```
-   Activate the virtual environment using the command
-    
-   Windows:
-   ```Shell
-   $ env\Scripts\activate.bat
-   ```
-   Linux:
-   ```Shell
-   $ source env/bin/activate
-   ```
-   Install the required Python packages using the command 
-   ```Shell
-   $ pip install -r requirements.txt
-   ```
-   Run the Django migrations using the command
-   ```Shell
-   $ python manage.py migrate
-   ```
-   Create a new superuser account using the command
-   ```Shell
-   $ python manage.py createsuperuser
-   ```
-   Start the Django development server using the command
-   ```Shell
-   $ python manage.py runserver
-   ```
-    
-## Frontend Side:
-   To get the frontend up and running, follow these steps:
-   
-   Clone the repository and navigate to the backend directory
-   ```Shell
-   $ git clone https://github.com/tmsnn/Journey_Journal.git
-   ```
+Clone the repository and enter its root directory. Create a Python virtual environment and install the backend dependencies:
 
-   Install the required Node.js packages using the command
-   ```Shell
-   $ npm install
-   ```
-   Start the Angular development server using the command
-   ```Shell
-   $ ng serve
-   ```
-    
+```bash
+python3 -m venv venv
+source venv/bin/activate
+python -m pip install -r Backend/requirements.txt
+```
+
+On Windows, activate the environment with `venv\Scripts\activate.bat`.
+
+### Backend
+
+```bash
+cd Backend/journey_journal_back
+python manage.py migrate
+python manage.py createsuperuser
+python manage.py runserver
+```
+
+### Frontend
+
+Open another terminal at the repository root:
+
+```bash
+cd Frontend/journey_journal_front
+npm ci
+npm start
+```
+
 ## Usage:
 Once both the backend and frontend are up and running, you can access the web application by navigating to http://localhost:4200 in your web browser.
 
@@ -91,14 +66,6 @@ The application provides the following API endpoints:
     
 ## Contributing:
 Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
-
-
-## Group members:
-| Surname       | Name          | Github                                            |
-| :-----------: |:-------------:| :-------------:                                   |
-| Akhtanov      | Amir          | [Click Here](https://github.com/AdonisVernaliss)  |
-| Ten           | Olga          | [Click Here](https://github.com/21BTen)           |
-| Nyshanbek     | Tomiris       | [Click Here](https://github.com//tmsnn)           |
 
 ## License
 This project is licensed under the MIT License - see the `LICENSE` file for details.
